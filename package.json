@@ -1,14 +1,14 @@
 {
   "name": "letters-social",
-  "homepage": "https://lethang302822-ai.github.io/letters-social",
+  "homepage": "https://lethang302822-ai.github.io/letters-social-2.0",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist",
+   "predeploy": "npm run build",
+   "deploy": "gh-pages -d dist",
     "lint": "oxlint",
     "preview": "vite preview"
   },
